@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you reference this defensive publication, please cite it as below."
+title: "Transient Cordon-Fence Pinning of Recreate Rollouts to the ReadWriteOnce-Volume-Holder Node"
+abstract: >-
+  This document establishes public, dated prior art over a deployment-orchestration mechanism that eliminates the ReadWriteOnce (RWO) "Multi-Attach" deadlock during a Recreate-strategy rollout of a Kubernetes workload that mounts a single-attach persistent volume. At deploy time the mechanism discovers the volume-holder node from the running pod's spec.nodeName, then cordons every other node in the workload's scheduling pool for the rollout window only, so the replacement pod can schedule onto exactly one node — the holder — making Multi-Attach structurally impossible. Bookkeeping is ownership-aware: only nodes this run cordoned are recorded, nodes already cordoned by others are left untouched, and an exit trap reverses only self-cordoned nodes on success, failure, rollback, timeout, or interrupt. The fence is deliberately held through failure rollback (the rollback pod mounts the same volume) and safely released after set-image on a timeout because a scheduled pod is already node-bound and cannot migrate. The disclosure includes figures, a data model, a worked example, a prior-art delta, an independent claim with sixteen dependent claims, and a clean-room, dependency-free, offline-runnable Node.js reference implementation. Published 2026-07-03 to establish dated public prior art.
+type: report
+authors:
+  - family-names: "Assuncao"
+    given-names: "Gustavo"
+    affiliation: "Gus IT LLC (Florida, USA)"
+version: "1.0"
+date-released: "2026-07-03"
+license: AGPL-3.0-or-later
+keywords:
+  - ReadWriteOnce Multi-Attach
+  - Recreate rollout
+  - node cordon fence
+  - volume-holder pinning
+  - stateful deployment orchestration
+  - reversible admission control
+  - transient scheduling constraint
+  - cold-pull tolerant rollout
+repository-code: "https://github.com/gusitllc/transient-cordon-fence-rwo-rollout-pinning"

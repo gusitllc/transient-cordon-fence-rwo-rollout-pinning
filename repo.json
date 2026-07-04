@@ -1,0 +1,14 @@
+{
+  "name": "transient-cordon-fence-rwo-rollout-pinning",
+  "description": "A deploy-time, reversible admission fence derived from live volume-attachment state that makes a Multi-Attach deadlock impossible during a Recreate rollout of a single-attach-volume workload",
+  "topics": [
+    "defensive-publication",
+    "kubernetes",
+    "stateful-workloads",
+    "prior-art",
+    "deploy-cd",
+    "rwo-volumes"
+  ],
+  "visibility": "public",
+  "homepage": ""
+}

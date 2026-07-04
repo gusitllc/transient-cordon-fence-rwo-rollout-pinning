@@ -1,0 +1,27 @@
+{
+  "name": "transient-cordon-fence-rwo-rollout-pinning",
+  "version": "1.0.0",
+  "description": "Defensive-publication reference implementation: A deploy-time, reversible admission fence derived from live volume-attachment state that makes a Multi-Attach deadlock impossible during a Recreate rollout of a single-attach-volume workload",
+  "license": "AGPL-3.0-or-later",
+  "private": false,
+  "type": "module",
+  "author": "Gustavo Assuncao, PhD (Gus IT LLC)",
+  "homepage": "https://github.com/gusitllc/transient-cordon-fence-rwo-rollout-pinning",
+  "keywords": [
+    "ReadWriteOnce Multi-Attach",
+    "Recreate rollout",
+    "node cordon fence",
+    "volume-holder pinning",
+    "stateful deployment orchestration",
+    "reversible admission control",
+    "transient scheduling constraint",
+    "cold-pull tolerant rollout"
+  ],
+  "scripts": {
+    "start": "node src/example.js",
+    "test": "node src/example.js"
+  },
+  "engines": {
+    "node": ">=16"
+  }
+}
